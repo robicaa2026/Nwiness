@@ -1,0 +1,7 @@
+project_id = "lmziurhotlvhcwnkzrqp"
+
+[functions.analyze-tender]
+verify_jwt = false
+
+[functions.send-verification]
+verify_jwt = false
